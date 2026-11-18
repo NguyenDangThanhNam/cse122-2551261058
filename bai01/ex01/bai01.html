@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bốn mùa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@700&family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-khung: #FFFDE7;
+      --border-khung: #9E9E9E;
+      --bg-tieu-de: #FFD9E6;
+      --mau-do: #D40000;
+      --mau-xanh: #0033CC;
+      --rong-khung: 640px;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Noto Serif", Cambria, "Times New Roman", serif;
+    }
+
+    .khung-tho {
+      width: var(--rong-khung);
+      max-width: 100%;
+      box-sizing: border-box;
+      background-color: var(--bg-khung);
+      border: 1px solid var(--border-khung);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .khung-tho h1 {
+      /* Gelasio: font giống Georgia, hỗ trợ đủ dấu tiếng Việt */
+      font-family: Gelasio, "Noto Serif", Cambria, "Times New Roman", serif;
+      color: var(--mau-do);
+      background-color: var(--bg-tieu-de);
+      font-size: 26px;
+      font-weight: 700;
+      padding: 6px 0;
+      margin: 0 0 20px;
+      /* tiêu đề đậm hơn một chút */
+      -webkit-text-stroke: 0.4px currentColor;
+    }
+
+    .kho {
+      font-style: italic;
+      line-height: 1.7;
+      margin: 0;
+      /* thân bài nhẹ hơn một chút (trước đây 0.3px / 0.4px) */
+      -webkit-text-stroke: 0.2px currentColor;
+      text-shadow: 0 0 0.2px currentColor;
+    }
+
+    .xanh {
+      color: var(--mau-xanh);
+    }
+
+    .do {
+      color: var(--mau-do);
+    }
+
+    hr {
+      width: 55%;
+      border: none;
+      border-top: 1px solid var(--mau-xanh);
+      margin: 14px auto;
+    }
+  </style>
+</head>
+<body>
+  <article class="khung-tho">
+    <h1>BỐN MÙA</h1>
+
+    <p class="kho xanh">
+      Xuân về hoa nở khắp trời<br>
+      Hạ sang nắng cháy rạng ngời phố quen<br>
+      Thu về lá rụng bên thềm
+    </p>
+
+    <hr>
+
+    <p class="kho do">
+      Đông sang gió lạnh bên em đợi chờ<br>
+      Bốn mùa là bốn giấc mơ<br>
+      Thời gian đi mãi ta chờ đợi ai
+    </p>
+
+    <hr>
+
+    <p class="kho xanh">
+      Một năm rồi lại một năm<br>
+      Vẫn còn câu hát thì thầm quê hương<br>
+      Chờ xuân nắng mới soi đường
+    </p>
+  </article>
+</body>
+</html>
