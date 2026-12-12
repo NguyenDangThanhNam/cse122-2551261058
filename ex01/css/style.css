@@ -25,3 +25,14 @@ body {
   padding: 24px;
   text-align: center;
 }
+
+.poem-box h1 {
+  font-family: Gelasio, "Noto Serif", Cambria, "Times New Roman", serif;
+  color: var(--color-red);
+  background-color: var(--bg-title);
+  font-size: 26px;
+  font-weight: 700;
+  padding: 6px 0;
+  margin: 0 0 20px;
+  -webkit-text-stroke: 0.4px currentColor;
+}
