@@ -36,3 +36,19 @@ body {
   margin: 0 0 20px;
   -webkit-text-stroke: 0.4px currentColor;
 }
+
+.stanza {
+  font-style: italic;
+  line-height: 1.7;
+  margin: 0;
+  -webkit-text-stroke: 0.2px currentColor;
+  text-shadow: 0 0 0.2px currentColor;
+}
+
+.blue {
+  color: var(--color-blue);
+}
+
+.red {
+  color: var(--color-red);
+}
