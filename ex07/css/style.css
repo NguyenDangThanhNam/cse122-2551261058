@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #ECEFF1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 24px;
+    color: #1a1a1a;
+}
+article.khung-km {
+    width: 860px;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    -webkit-text-stroke: 0.4px currentColor;
+}
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    font-size: 14px;
+    -webkit-text-stroke: 0.25px currentColor;
+}
+.noi-dung {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 16px 18px;
+    padding: 24px 24px 28px;
+}
+.vach-ngan {
+    grid-column: 2;
+    grid-row: 1;
+    background-color: #E0E0E0;
+    width: 1px;
+}
+.cot-trai {
+    grid-column: 3;
+    grid-row: 1;
+}
+.cot-phai {
+    grid-column: 1;
+    grid-row: 2;
+}
+.cot-trai::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+.anh-sp {
+    float: right;
+    width: 168px;
+    height: auto;
+    margin: 0 0 8px 12px;
+}
+.muc-km {
+    margin-bottom: 14px;
+}
+.muc-km:last-child {
+    margin-bottom: 0;
+}
+.muc-km h2 {
+    color: #C8102E;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 6px;
+    -webkit-text-stroke: 0.25px currentColor;
+}
+.muc-km ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    -webkit-text-stroke: 0.2px currentColor;
+    text-shadow: 0 0 0.2px currentColor;
+}
+.muc-km strong {
+    -webkit-text-stroke: 0.25px currentColor;
+}
+.muc-km li {
+    margin-bottom: 5px;
+}
+.muc-km li:last-child {
+    margin-bottom: 0;
+}
+@media (max-width: 700px) {
+    .noi-dung {
+        grid-template-columns: 1fr;
+    }
+    .vach-ngan,
+    .cot-trai,
+    .cot-phai {
+        grid-column: 1;
+        grid-row: auto;
+    }
+    .vach-ngan {
+        width: 100%;
+        height: 1px;
+    }
+}

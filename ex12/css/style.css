@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../images/Nen.gif');
+    background-repeat: repeat;
+}
+
+.khung-bai {
+    width: 640px;
+    max-width: 95%;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+    padding: 32px 38px;
+}
+
+.to-lich {
+    font-family: Georgia, 'Times New Roman', serif;
+    border: 1px solid #ccc;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    text-align: center;
+    padding: 24px 20px;
+}
+
+.to-lich .nam {
+    color: #C62828;
+    font-size: 15px;
+    font-weight: normal;
+    -webkit-text-stroke: 0.2px currentColor;
+    margin-bottom: 4px;
+}
+
+.to-lich .thang {
+    color: #1565C0;
+    font-size: 21px;
+    font-weight: normal;
+    -webkit-text-stroke: 0.2px currentColor;
+    margin-bottom: 18px;
+}
+
+.to-lich .ngay {
+    color: #C62828;
+    font-size: 62px;
+    font-weight: bold;
+    line-height: 1.05;
+    margin: 0;
+}
+
+.to-lich .thu {
+    color: #1565C0;
+    font-size: 21px;
+    font-weight: normal;
+    -webkit-text-stroke: 0.2px currentColor;
+    margin-top: 6px;
+}
+
+.chao {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #C62828;
+    font-size: 20px;
+    font-weight: normal;
+    -webkit-text-stroke: 0.2px currentColor;
+    font-style: italic;
+    margin: 24px 0;
+    text-align: center;
+}
+
+#form-lich {
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid #1565C0;
+    border-radius: 10px;
+    padding: 18px 44px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#form-lich .nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#form-lich label {
+    font-size: 16px;
+    font-weight: normal;
+    color: #222;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+#form-lich input[type="number"] {
+    font-family: inherit;
+    width: 96px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 16px;
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+#form-lich input[type="number"]::-webkit-inner-spin-button,
+#form-lich input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#form-lich button[type="submit"] {
+    font-family: inherit;
+    width: 78px;
+    height: 56px;
+    background-color: #546E7A;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    line-height: 1.25;
+    font-size: 16px;
+    font-weight: normal;
+    text-align: center;
+    cursor: pointer;
+}
+
+#form-lich button[type="submit"]:hover {
+    background-color: #455A64;
+}
