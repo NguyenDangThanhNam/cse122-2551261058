@@ -150,3 +150,55 @@ body.toi .cong-gat .nut-tron {
     color: var(--chu-phu);
     font-size: 0.9rem;
 }
+.cong-gat:hover {
+    opacity: 0.9;
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 22px 14px;
+    }
+
+    .thanh-dau {
+        margin-bottom: 18px;
+    }
+
+    .page-title {
+        font-size: 1.3rem;
+    }
+
+    .theme-card {
+        padding: 16px 18px;
+    }
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .page-title {
+        font-size: 1.15rem;
+    }
+
+    .theme-card {
+        padding: 14px 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .cong-gat,
+    .nut-tron,
+    .theme-card,
+    .card-title,
+    .card-desc,
+    .status-text {
+        transition: none;
+    }
+}
