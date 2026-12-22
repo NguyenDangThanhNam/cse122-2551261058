@@ -1,0 +1,129 @@
+:root {
+    --bg-page: #0a0e12;
+    --bg-card: #1c2226;
+    --bg-btn: #252d34;
+    --bg-btn-hover: #313b44;
+    --bg-btn-active: #0d6efd;
+    --text-btn: #e5e7eb;
+    --text-active: #ffffff;
+    --focus-color: #60a5fa;
+    --radius-card: 12px;
+    --radius-btn: 6px;
+    --font-ui: Arial, Helvetica, sans-serif;
+    --font-display: Georgia, Cambria, "Times New Roman", serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    color: var(--text-btn);
+    font-family: var(--font-ui);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.svg-filters {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.lab-page {
+    width: 100%;
+    max-width: 760px;
+}
+
+.effect-lab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.khung-anh {
+    margin: 0;
+    width: 100%;
+    max-width: 440px;
+    min-height: 180px;
+    background-color: var(--bg-card);
+    border-radius: var(--radius-card);
+    padding: 28px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.rose-img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 220px;
+    transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+.art-caption {
+    margin: 0;
+    padding: 0 6px;
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.3;
+    text-align: center;
+    background: linear-gradient(90deg, #b8860b 0%, #f6e27a 42%, #d4af37 70%, #f6e27a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.thanh-nut {
+    width: 100%;
+    max-width: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.fx-btn {
+    padding: 8px 14px;
+    border-radius: var(--radius-btn);
+    background-color: var(--bg-btn);
+    color: var(--text-btn);
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.2;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+
+.fx-btn:hover {
+    background-color: var(--bg-btn-hover);
+}
+
+.fx-btn:active {
+    transform: scale(0.96);
+}
