@@ -1,0 +1,23 @@
+:root {
+    --card-max-width: 720px;
+    --group-gap: 0.5rem;
+    --card-pad-sm: 1.25rem;
+    --focus-ring: #198754;
+    --focus-ring-dark: #4ade80;
+    --transition-base: 0.2s ease;
+    --bg-page-dark: #0f172a;
+    --bg-surface-dark: #1e293b;
+    --bg-input-dark: #0f172a;
+    --bg-alert-dark: #052e16;
+    --border-dark: #334155;
+    --border-alert-dark: #166534;
+    --text-main-dark: #f8fafc;
+    --text-muted-dark: #cbd5e1;
+    --text-alert-dark: #bbf7d0;
+    --shadow-dark: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.club-card {
+    max-width: var(--card-max-width);
+    overflow: hidden;
+}
