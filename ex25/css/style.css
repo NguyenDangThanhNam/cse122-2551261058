@@ -41,3 +41,17 @@ main {
     transform: translateY(var(--card-hover-lift));
     box-shadow: var(--shadow-card-hover);
 }
+:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
