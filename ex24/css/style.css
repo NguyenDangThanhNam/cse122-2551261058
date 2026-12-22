@@ -221,3 +221,38 @@ body {
         transform: none;
     }
 }
+@media (max-width: 768px) {
+    body {
+        padding: 28px 16px;
+    }
+
+    .pricing-header {
+        margin-bottom: 28px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot,
+    .plan:hover,
+    .plan:focus-within,
+    .plan.hot:hover,
+    .plan.hot:focus-within {
+        transform: none;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 22px 12px;
+    }
+
+    .pricing-title {
+        font-size: 1.45rem;
+    }
+
+    .price-value {
+        font-size: 2rem;
+    }
+}
