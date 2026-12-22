@@ -23,10 +23,10 @@ Bài thực hành môn CSE122 xây dựng thư viện ảnh 6 danh thắng Việ
     │   └── style.css
     ├── images/
     │   ├── 1-vinh-ha-long.jpg
-    │   ├── 2-hang-son-doong.jpg
+    │   ├── 2-son-doong.jpg
     │   ├── 3-thac-ban-gioc.jpg
     │   ├── 4-fansipan.jpg
-    │   ├── 5-dong-bang-song-cuu-long.jpg
+    │   ├── 5-mekong.jpg
     │   ├── 6-phong-nha.jpg
     │   └── preview.jpg
     └── README.md
