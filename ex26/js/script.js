@@ -50,3 +50,21 @@ if (form && hoTenInput && maSvInput && lopSelect && ketQua) {
         ketQua.classList.remove('d-none');
     });
 }
+if (form) {
+    form.addEventListener('reset', () => {
+        clearCustomMessages();
+        hideResult();
+    });
+}
+
+if (hoTenInput) {
+    hoTenInput.addEventListener('input', () => {
+        hoTenInput.setCustomValidity('');
+    });
+}
+
+if (maSvInput) {
+    maSvInput.addEventListener('input', () => {
+        maSvInput.setCustomValidity('');
+    });
+}
