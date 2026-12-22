@@ -56,3 +56,14 @@
         transform: none;
     }
 }
+@media (max-width: 575.98px) {
+    .card-img-top {
+        height: var(--card-img-height-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title {
+        font-size: var(--title-size-sm);
+    }
+}
