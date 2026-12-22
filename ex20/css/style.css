@@ -127,3 +127,132 @@ body {
 .fx-btn:active {
     transform: scale(0.96);
 }
+#fx-gray:checked ~ .thanh-nut label[for="fx-gray"],
+#fx-xray:checked ~ .thanh-nut label[for="fx-xray"],
+#fx-invert:checked ~ .thanh-nut label[for="fx-invert"],
+#fx-fliph:checked ~ .thanh-nut label[for="fx-fliph"],
+#fx-flipv:checked ~ .thanh-nut label[for="fx-flipv"],
+#fx-glow:checked ~ .thanh-nut label[for="fx-glow"],
+#fx-shadow:checked ~ .thanh-nut label[for="fx-shadow"],
+#fx-bold-shadow:checked ~ .thanh-nut label[for="fx-bold-shadow"],
+#fx-drop-shadow:checked ~ .thanh-nut label[for="fx-drop-shadow"],
+#fx-blur:checked ~ .thanh-nut label[for="fx-blur"],
+#fx-wave:checked ~ .thanh-nut label[for="fx-wave"],
+#fx-mask:checked ~ .thanh-nut label[for="fx-mask"],
+#fx-alpha:checked ~ .thanh-nut label[for="fx-alpha"] {
+    background-color: var(--bg-btn-active);
+    color: var(--text-active);
+}
+
+#fx-gray:checked ~ .khung-anh .rose-img {
+    filter: grayscale(1);
+}
+
+#fx-xray:checked ~ .khung-anh .rose-img {
+    filter: grayscale(1) invert(1);
+}
+
+#fx-invert:checked ~ .khung-anh .rose-img {
+    filter: invert(1);
+}
+
+#fx-fliph:checked ~ .khung-anh .rose-img {
+    transform: scaleX(-1);
+}
+
+#fx-flipv:checked ~ .khung-anh .rose-img {
+    transform: scaleY(-1);
+}
+
+#fx-glow:checked ~ .khung-anh .rose-img {
+    filter: drop-shadow(0 0 8px #facc15) drop-shadow(0 0 18px rgba(250, 204, 21, 0.7));
+}
+
+#fx-shadow:checked ~ .khung-anh .rose-img {
+    filter: drop-shadow(4px 4px 4px rgba(0, 0, 0, 0.85));
+}
+
+#fx-bold-shadow:checked ~ .khung-anh .rose-img {
+    filter: drop-shadow(8px 8px 0 rgba(0, 0, 0, 0.95));
+}
+
+#fx-drop-shadow:checked ~ .khung-anh .rose-img {
+    filter: drop-shadow(6px 6px 10px rgba(255, 255, 255, 0.4));
+}
+
+#fx-blur:checked ~ .khung-anh .rose-img {
+    filter: blur(4px);
+}
+
+#fx-wave:checked ~ .khung-anh .rose-img {
+    filter: url(#song);
+}
+
+#fx-mask:checked ~ .khung-anh .rose-img {
+    -webkit-mask-image: radial-gradient(ellipse at center, #000000 48%, transparent 92%);
+    mask-image: radial-gradient(ellipse at center, #000000 48%, transparent 92%);
+}
+
+#fx-alpha:checked ~ .khung-anh .rose-img {
+    filter: opacity(0.35);
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-color);
+    outline-offset: 2px;
+}
+
+#fx-gray:focus-visible ~ .thanh-nut label[for="fx-gray"],
+#fx-xray:focus-visible ~ .thanh-nut label[for="fx-xray"],
+#fx-invert:focus-visible ~ .thanh-nut label[for="fx-invert"],
+#fx-fliph:focus-visible ~ .thanh-nut label[for="fx-fliph"],
+#fx-flipv:focus-visible ~ .thanh-nut label[for="fx-flipv"],
+#fx-glow:focus-visible ~ .thanh-nut label[for="fx-glow"],
+#fx-shadow:focus-visible ~ .thanh-nut label[for="fx-shadow"],
+#fx-bold-shadow:focus-visible ~ .thanh-nut label[for="fx-bold-shadow"],
+#fx-drop-shadow:focus-visible ~ .thanh-nut label[for="fx-drop-shadow"],
+#fx-blur:focus-visible ~ .thanh-nut label[for="fx-blur"],
+#fx-wave:focus-visible ~ .thanh-nut label[for="fx-wave"],
+#fx-mask:focus-visible ~ .thanh-nut label[for="fx-mask"],
+#fx-alpha:focus-visible ~ .thanh-nut label[for="fx-alpha"] {
+    outline: 2px solid var(--focus-color);
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .khung-anh {
+        padding: 22px 18px 20px;
+    }
+
+    .art-caption {
+        font-size: 1.25rem;
+    }
+
+    .thanh-nut {
+        gap: 6px;
+    }
+
+    .fx-btn {
+        padding: 7px 11px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .khung-anh {
+        padding: 18px 14px;
+    }
+
+    .art-caption {
+        font-size: 1.15rem;
+    }
+
+    .fx-btn {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+}
