@@ -83,3 +83,17 @@ body {
     object-fit: cover;
     transition: transform var(--transition-zoom);
 }
+.lop-phu {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    padding: 30px 14px 12px;
+    background: linear-gradient(to bottom, var(--overlay-start), var(--overlay-end));
+    color: var(--text-caption);
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    pointer-events: none;
+    transition: background var(--transition-card);
+}
