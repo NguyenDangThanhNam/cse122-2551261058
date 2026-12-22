@@ -178,3 +178,46 @@ body {
     background-color: var(--color-primary);
     color: var(--text-on-primary);
 }
+.plan:hover,
+.plan:focus-within {
+    transform: translateY(var(--card-hover-lift));
+    box-shadow: var(--shadow-card-hover);
+}
+
+.plan.hot:hover,
+.plan.hot:focus-within {
+    transform: translateY(var(--hot-hover-lift));
+    box-shadow: var(--shadow-hot-hover);
+}
+
+.plan-btn:hover {
+    background-color: var(--bg-btn-hover);
+}
+
+.plan-btn--primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.plan-btn:active {
+    transform: scale(0.98);
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .plan-btn {
+        transition: none;
+    }
+
+    .plan:hover,
+    .plan:focus-within,
+    .plan.hot:hover,
+    .plan.hot:focus-within,
+    .plan-btn:active {
+        transform: none;
+    }
+}
