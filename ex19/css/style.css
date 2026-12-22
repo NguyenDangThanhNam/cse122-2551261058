@@ -56,3 +56,59 @@ body {
     line-height: 1.3;
     text-shadow: 1px 1px 0 #f5e6a8, 2px 2px 4px rgba(0, 0, 0, 0.25);
 }
+.content-box {
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-box);
+    padding: 18px 22px;
+    background-color: var(--bg-page);
+}
+
+.content-box p {
+    margin: 0 0 14px;
+    font-size: 1rem;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.content-box p:last-child {
+    margin-bottom: 0;
+}
+
+.highlight {
+    color: var(--color-highlight);
+    font-weight: 700;
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-color);
+    outline-offset: 2px;
+}
+
+@media (max-width: 680px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    .muine-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .muine-media {
+        max-width: 420px;
+    }
+
+    .muine-content h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 400px) {
+    .muine-content h1 {
+        font-size: 22px;
+    }
+
+    .content-box {
+        padding: 14px 16px;
+    }
+}
