@@ -156,3 +156,17 @@ body {
         grid-template-columns: 1fr;
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --text-title: #f8fafc;
+        --text-subtitle: #cbd5e1;
+        --text-caption: #f8fafc;
+        --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.45);
+        --shadow-card-hover: 0 12px 26px rgba(0, 0, 0, 0.6);
+        --overlay-end: rgba(2, 6, 23, 0.85);
+        --overlay-end-hover: rgba(2, 6, 23, 0.94);
+        --focus-ring: #60a5fa;
+    }
+}
