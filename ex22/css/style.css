@@ -98,3 +98,55 @@ body.toi .cong-gat {
 body.toi .cong-gat .nut-tron {
     transform: translateX(calc(var(--rong-gat) - var(--co-cham) - var(--lech-cham) * 2));
 }
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.theme-card {
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: var(--bo-the);
+    padding: 20px 24px;
+    transition: background-color var(--chuyen-mau), border-color var(--chuyen-mau), color var(--chuyen-mau);
+}
+
+.card-title {
+    margin: 0 0 8px;
+    color: var(--nhan);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    transition: color var(--chuyen-mau);
+}
+
+.card-desc {
+    margin: 0;
+    color: var(--chu);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+    transition: color var(--chuyen-mau);
+}
+
+.card-desc code {
+    font-family: var(--font-mono);
+    font-size: 0.92em;
+}
+
+.status-text {
+    margin: 18px 0 0;
+    color: var(--chu-phu);
+    font-size: 0.9rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    transition: color var(--chuyen-mau);
+}
+
+.no-script-note {
+    margin: 12px 0 0;
+    color: var(--chu-phu);
+    font-size: 0.9rem;
+}
