@@ -33,3 +33,11 @@ main {
 .card-text {
     overflow-wrap: anywhere;
 }
+.card {
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card:hover {
+    transform: translateY(var(--card-hover-lift));
+    box-shadow: var(--shadow-card-hover);
+}
