@@ -14,6 +14,11 @@ const PRECEDENCE = {
     'u−': 3,
 };
 
+let expression = '';
+let resultText = '0';
+let lastValidResult = null;
+let justEvaluated = false;
+
 function formatExpression(raw) {
     let out = '';
     for (let i = 0; i < raw.length; i += 1) {
@@ -226,3 +231,257 @@ function evaluateExpression(raw) {
 
     return { value: stack[0] };
 }
+
+function updateDisplay() {
+    if (expressionDisplay) {
+        expressionDisplay.textContent = formatExpression(expression);
+        expressionDisplay.scrollLeft = expressionDisplay.scrollWidth;
+    }
+    if (resultDisplay) {
+        resultDisplay.textContent = resultText;
+        resultDisplay.scrollLeft = resultDisplay.scrollWidth;
+    }
+}
+
+function updatePreview() {
+    if (!expression) {
+        resultText = '0';
+        lastValidResult = null;
+        return;
+    }
+    const evaluated = evaluateExpression(expression);
+    if (!evaluated.error) {
+        resultText = formatNumber(evaluated.value);
+        lastValidResult = resultText;
+    }
+}
+
+function getLastNumberSegment() {
+    const parts = expression.split(/[+−×÷()%]/);
+    return parts[parts.length - 1];
+}
+
+function appendNumber(digit) {
+    if (justEvaluated) {
+        expression = '';
+        justEvaluated = false;
+    }
+    const last = expression.slice(-1);
+    if (last === ')' || last === '%') {
+        expression += '×';
+    }
+    const segment = getLastNumberSegment();
+    if (segment === '0') {
+        expression = expression.slice(0, -1) + digit;
+    } else {
+        expression += digit;
+    }
+    updatePreview();
+    updateDisplay();
+}
+
+function appendDecimal() {
+    if (justEvaluated) {
+        expression = '';
+        justEvaluated = false;
+    }
+    const last = expression.slice(-1);
+    if (last === ')' || last === '%') {
+        expression += '×0.';
+    } else {
+        const segment = getLastNumberSegment();
+        if (segment.includes('.')) {
+            return;
+        }
+        if (expression === '' || OPERATORS.has(last) || last === '(') {
+            expression += '0.';
+        } else {
+            expression += '.';
+        }
+    }
+    updateDisplay();
+}
+
+function appendOperator(op) {
+    if (justEvaluated) {
+        if (lastValidResult === null) {
+            return;
+        }
+        expression = lastValidResult.replace(/-/g, '−');
+        justEvaluated = false;
+    }
+
+    const last = expression.slice(-1);
+    if (expression === '') {
+        if (op === '−') {
+            expression = '−';
+            updateDisplay();
+        }
+        return;
+    }
+
+    if (last === '(') {
+        if (op === '−') {
+            expression += '−';
+            updateDisplay();
+        }
+        return;
+    }
+
+    if (op === '−' && (last === '×' || last === '÷')) {
+        expression += '−';
+        updateDisplay();
+        return;
+    }
+
+    if (OPERATORS.has(last)) {
+        expression = expression.replace(/[+−×÷]+$/, '');
+        if (expression === '' || expression.slice(-1) === '(') {
+            if (op === '−') {
+                expression += '−';
+            }
+            updateDisplay();
+            return;
+        }
+    }
+
+    expression += op;
+    updateDisplay();
+}
+
+function appendParenthesis() {
+    if (justEvaluated) {
+        expression = '';
+        justEvaluated = false;
+    }
+    const openCount = (expression.match(/\(/g) || []).length;
+    const closeCount = (expression.match(/\)/g) || []).length;
+    const last = expression.slice(-1);
+    const canClose = openCount > closeCount && ((last >= '0' && last <= '9') || last === ')' || last === '%');
+    expression += canClose ? ')' : '(';
+    updatePreview();
+    updateDisplay();
+}
+
+function appendPercent() {
+    if (justEvaluated) {
+        if (lastValidResult === null) {
+            return;
+        }
+        expression = lastValidResult.replace(/-/g, '−');
+        justEvaluated = false;
+    }
+    const last = expression.slice(-1);
+    if ((last >= '0' && last <= '9') || last === ')' || last === '%') {
+        expression += '%';
+        updatePreview();
+        updateDisplay();
+    }
+}
+
+function clearAll() {
+    expression = '';
+    resultText = '0';
+    lastValidResult = null;
+    justEvaluated = false;
+    updateDisplay();
+}
+
+function backspace() {
+    if (justEvaluated) {
+        justEvaluated = false;
+    }
+    if (!expression) {
+        return;
+    }
+    expression = expression.slice(0, -1);
+    if (!expression) {
+        resultText = '0';
+        lastValidResult = null;
+    } else {
+        updatePreview();
+    }
+    updateDisplay();
+}
+
+function calculateResult() {
+    if (!expression) {
+        return;
+    }
+    const evaluated = evaluateExpression(expression);
+    if (evaluated.error) {
+        resultText = 'Lỗi';
+        lastValidResult = null;
+    } else {
+        resultText = formatNumber(evaluated.value);
+        lastValidResult = resultText;
+    }
+    justEvaluated = true;
+    updateDisplay();
+}
+
+function handleAction(action, value) {
+    if (action === 'number') {
+        appendNumber(value);
+    } else if (action === 'decimal') {
+        appendDecimal();
+    } else if (action === 'operator') {
+        appendOperator(value);
+    } else if (action === 'paren') {
+        appendParenthesis();
+    } else if (action === 'percent') {
+        appendPercent();
+    } else if (action === 'clear') {
+        clearAll();
+    } else if (action === 'equals') {
+        calculateResult();
+    }
+}
+
+if (keypad) {
+    keypad.addEventListener('click', (event) => {
+        const button = event.target.closest('button[data-action]');
+        if (!button) {
+            return;
+        }
+        handleAction(button.dataset.action, button.dataset.value || '');
+    });
+}
+
+document.addEventListener('keydown', (event) => {
+    const { key } = event;
+    if (key >= '0' && key <= '9') {
+        appendNumber(key);
+    } else if (key === '.') {
+        appendDecimal();
+    } else if (key === '+') {
+        appendOperator('+');
+    } else if (key === '-') {
+        appendOperator('−');
+    } else if (key === '*') {
+        appendOperator('×');
+    } else if (key === '/') {
+        event.preventDefault();
+        appendOperator('÷');
+    } else if (key === '%') {
+        appendPercent();
+    } else if (key === '(' || key === ')') {
+        if (justEvaluated) {
+            expression = '';
+            justEvaluated = false;
+        }
+        expression += key;
+        updatePreview();
+        updateDisplay();
+    } else if (key === 'Enter' || key === '=') {
+        event.preventDefault();
+        calculateResult();
+    } else if (key === 'Backspace') {
+        event.preventDefault();
+        backspace();
+    } else if (key === 'Escape' || key === 'c' || key === 'C') {
+        clearAll();
+    }
+});
+
+updateDisplay();
