@@ -88,6 +88,58 @@ body {
     overflow-x: auto;
 }
 
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn {
+    height: 56px;
+    border: none;
+    border-radius: var(--radius-btn);
+    color: var(--text-light);
+    font-family: var(--font-ui);
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+    filter: brightness(1.12);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn-number {
+    background-color: var(--bg-num);
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+.btn-operator {
+    background-color: var(--bg-op);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.btn-clear {
+    background-color: var(--bg-clear);
+    font-weight: 700;
+}
+
+.btn-equals {
+    background-color: var(--bg-equals);
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
 .no-script-note {
     margin: 12px 0 0;
     color: var(--text-light);
@@ -98,4 +150,24 @@ body {
 :focus-visible {
     outline: 2px solid var(--focus-color);
     outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .may-tinh {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .keypad {
+        gap: 8px;
+    }
+
+    .btn {
+        height: 52px;
+    }
 }
