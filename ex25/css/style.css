@@ -23,3 +23,13 @@ body {
 main {
     flex: 1;
 }
+.card-img-top {
+    height: var(--card-img-height);
+    object-fit: cover;
+}
+
+.hero-title,
+.card-title,
+.card-text {
+    overflow-wrap: anywhere;
+}
