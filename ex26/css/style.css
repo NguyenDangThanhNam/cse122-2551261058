@@ -21,3 +21,18 @@
     max-width: var(--card-max-width);
     overflow: hidden;
 }
+.club-card .card-header h1 {
+    color: inherit;
+    overflow-wrap: anywhere;
+}
+
+.club-card .form-group {
+    display: grid;
+    gap: var(--group-gap);
+}
+
+.club-card .form-label,
+.club-card .form-field label,
+.club-card .alert {
+    overflow-wrap: anywhere;
+}
