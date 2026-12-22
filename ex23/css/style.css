@@ -32,3 +32,30 @@ body {
     font-family: var(--font-ui);
     padding: 36px 20px;
 }
+.gallery-page {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.gallery-title {
+    margin: 0 0 8px;
+    color: var(--text-title);
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.gallery-subtitle {
+    margin: 0;
+    color: var(--text-subtitle);
+    font-size: 0.95rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
