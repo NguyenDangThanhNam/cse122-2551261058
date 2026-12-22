@@ -123,3 +123,64 @@ function validateConfirmPassword() {
     setFieldState(confirmPasswordInput, confirmPasswordFeedback, true, 'Hợp lệ');
     return true;
 }
+let confirmTouched = false;
+
+function validateAll() {
+    return [
+        { valid: validateFullName(), input: fullNameInput },
+        { valid: validateEmail(), input: emailInput },
+        { valid: validatePassword(), input: passwordInput },
+        { valid: validateConfirmPassword(), input: confirmPasswordInput },
+    ];
+}
+
+if (fullNameInput) {
+    fullNameInput.addEventListener('input', () => {
+        setFormStatus('', '');
+        validateFullName();
+    });
+}
+
+if (emailInput) {
+    emailInput.addEventListener('input', () => {
+        setFormStatus('', '');
+        validateEmail();
+    });
+}
+
+if (passwordInput) {
+    passwordInput.addEventListener('input', () => {
+        setFormStatus('', '');
+        validatePassword();
+        if (confirmTouched || (confirmPasswordInput && confirmPasswordInput.value.length > 0)) {
+            validateConfirmPassword();
+        }
+    });
+}
+
+if (confirmPasswordInput) {
+    confirmPasswordInput.addEventListener('input', () => {
+        confirmTouched = true;
+        setFormStatus('', '');
+        validateConfirmPassword();
+    });
+}
+
+if (registerForm) {
+    registerForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        confirmTouched = true;
+        const results = validateAll();
+        const firstInvalid = results.find((item) => !item.valid);
+
+        if (firstInvalid) {
+            setFormStatus('', '');
+            if (firstInvalid.input) {
+                firstInvalid.input.focus();
+            }
+            return;
+        }
+
+        setFormStatus('ok', '✓ Đăng ký tài khoản thành công!');
+    });
+}
