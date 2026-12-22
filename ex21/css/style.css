@@ -195,3 +195,51 @@ body {
     outline: 2px solid var(--focus-on-dark);
     outline-offset: -2px;
 }
+@media (max-width: 768px) {
+    .portal-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 18px 16px;
+    }
+
+    .ad-column {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 16px 20px;
+    }
+
+    .ad-img {
+        width: auto;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-banner {
+        padding: 12px 14px;
+        gap: 10px;
+    }
+
+    .banner-title {
+        font-size: 1.2rem;
+    }
+
+    .topic-list {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .demo-box {
+        padding: 14px 16px 20px;
+    }
+}
