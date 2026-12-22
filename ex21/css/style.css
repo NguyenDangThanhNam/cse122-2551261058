@@ -243,3 +243,24 @@ body {
         padding: 14px 16px 20px;
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-primary: #991B1B;
+        --color-primary-dark: #5C0000;
+        --color-banner-overlay-start: rgba(153, 27, 27, 0.9);
+        --color-banner-overlay-end: rgba(92, 0, 0, 0.78);
+        --color-heading: #f87171;
+        --color-border: #334155;
+        --color-menu-divider: rgba(255, 255, 255, 0.18);
+        --color-menu-hover: rgba(255, 255, 255, 0.12);
+        --bg-page: #0f172a;
+        --bg-surface: #1e293b;
+        --bg-highlight: #3f3108;
+        --text-body: #f1f5f9;
+        --text-highlight: #fef08a;
+        --text-light: #f8fafc;
+        --focus-color: #60a5fa;
+        --focus-on-dark: #FFEB3B;
+        --shadow-ad-hover: 0 4px 14px rgba(0, 0, 0, 0.45);
+    }
+}
