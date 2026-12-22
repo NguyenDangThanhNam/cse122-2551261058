@@ -66,3 +66,35 @@ body {
     line-height: 1.3;
     overflow-wrap: anywhere;
 }
+.cong-gat {
+    position: relative;
+    width: var(--rong-gat);
+    height: var(--cao-gat);
+    padding: 0;
+    border: none;
+    border-radius: var(--bo-vien-thuoc);
+    background-color: var(--nen-gat);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color var(--chuyen-mau), opacity var(--chuyen-mau);
+}
+
+.nut-tron {
+    position: absolute;
+    top: var(--lech-cham);
+    left: var(--lech-cham);
+    width: var(--co-cham);
+    height: var(--co-cham);
+    border-radius: var(--bo-vien-thuoc);
+    background-color: var(--mau-cham);
+    box-shadow: var(--bong-cham);
+    transition: transform var(--chuyen-mau);
+}
+
+body.toi .cong-gat {
+    background-color: var(--nhan);
+}
+
+body.toi .cong-gat .nut-tron {
+    transform: translateX(calc(var(--rong-gat) - var(--co-cham) - var(--lech-cham) * 2));
+}
