@@ -67,3 +67,56 @@
         font-size: var(--title-size-sm);
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --focus-ring: var(--focus-ring-dark);
+    }
+
+    body.bg-1 {
+        background-color: var(--bg-page-dark) !important;
+        color: var(--text-main-dark);
+    }
+
+    .page-title {
+        color: var(--text-heading-dark) !important;
+    }
+
+    .card,
+    .accordion,
+    .accordion-item,
+    .accordion-body,
+    .dialog {
+        background-color: var(--bg-surface-dark);
+        border-color: var(--border-dark);
+        color: var(--text-main-dark);
+        box-shadow: var(--shadow-dark) !important;
+    }
+
+    .card .fg-3 {
+        color: var(--text-muted-dark) !important;
+    }
+
+    .accordion-header {
+        background-color: var(--bg-surface-dark);
+        color: var(--text-main-dark);
+    }
+
+    .accordion-item[open] > .accordion-header {
+        background-color: var(--bg-accordion-open-dark);
+        color: var(--text-accordion-open-dark);
+    }
+
+    .dialog-header,
+    .dialog-footer {
+        border-color: var(--border-dark);
+    }
+
+    .dialog::backdrop {
+        background-color: var(--backdrop-dark);
+    }
+
+    .dialog .btn-close {
+        color: var(--text-main-dark);
+    }
+}
