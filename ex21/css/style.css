@@ -32,3 +32,13 @@ body {
     color: var(--text-body);
     font-family: var(--font-ui);
 }
+.portal-layout {
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: var(--menu-width) 1fr var(--qc-width);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+}
