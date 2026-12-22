@@ -59,3 +59,27 @@ body {
     line-height: 1.45;
     overflow-wrap: anywhere;
 }
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--grid-gap);
+}
+
+.o-anh {
+    position: relative;
+    margin: 0;
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    background-color: var(--bg-card);
+    box-shadow: var(--shadow-card);
+    cursor: pointer;
+    transition: box-shadow var(--transition-card);
+}
+
+.o-anh img {
+    display: block;
+    width: 100%;
+    height: var(--img-height);
+    object-fit: cover;
+    transition: transform var(--transition-zoom);
+}
