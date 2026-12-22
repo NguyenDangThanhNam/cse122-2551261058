@@ -36,3 +36,19 @@
 .club-card .alert {
     overflow-wrap: anywhere;
 }
+.club-card .form-control,
+.club-card button {
+    transition: border-color var(--transition-base), box-shadow var(--transition-base), background-color var(--transition-base);
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .club-card .form-control,
+    .club-card button {
+        transition: none;
+    }
+}
