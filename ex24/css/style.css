@@ -256,3 +256,28 @@ body {
         font-size: 2rem;
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --color-card-border: #334155;
+        --color-primary: #4f46e5;
+        --color-primary-hover: #6366f1;
+        --color-hot-border: #818cf8;
+        --bg-badge: #312e81;
+        --text-badge: #e0e7ff;
+        --bg-btn: #334155;
+        --bg-btn-hover: #475569;
+        --text-title: #f8fafc;
+        --text-subtitle: #cbd5e1;
+        --text-body: #e2e8f0;
+        --text-muted: #cbd5e1;
+        --text-btn: #f8fafc;
+        --text-on-primary: #ffffff;
+        --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35);
+        --shadow-card-hover: 0 14px 30px rgba(0, 0, 0, 0.48);
+        --shadow-hot: 0 18px 36px rgba(99, 102, 241, 0.3);
+        --shadow-hot-hover: 0 22px 42px rgba(99, 102, 241, 0.42);
+        --focus-ring: #818cf8;
+    }
+}
