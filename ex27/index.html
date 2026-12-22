@@ -12,6 +12,90 @@
 <body class="bg-1">
     <main class="container py-7">
         <h2 class="page-title text-center fg-danger mb-7">Danh lam thắng cảnh</h2>
+
+        <section class="row g-7" aria-label="Danh sách 3 danh lam thắng cảnh">
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng" width="400" height="267">
+                    <div class="card-body">
+                        <h5 class="card-title">Hang Sơn Đoòng</h5>
+                        <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+                        <button
+                            type="button"
+                            class="btn-solid theme-danger mt-auto w-100"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Hang Sơn Đoòng"
+                            data-info="Hang Sơn Đoòng — Lịch trình: 4 ngày 3 đêm khám phá hang động tại Quảng Bình. Giá vé mẫu: 5.500.000đ/người (bao gồm xe đưa đón và ăn uống cơ bản)."
+                        >Chi tiết</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long" width="400" height="267">
+                    <div class="card-body">
+                        <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
+                        <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+                        <button
+                            type="button"
+                            class="btn-solid theme-danger mt-auto w-100"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Đồng bằng sông Cửu Long"
+                            data-info="Đồng bằng sông Cửu Long — Lịch trình: 2 ngày 1 đêm tham quan chợ nổi, miệt vườn và chèo xuồng ba lá. Giá vé mẫu: 2.500.000đ/người."
+                        >Chi tiết</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha" width="400" height="267">
+                    <div class="card-body">
+                        <h5 class="card-title">Động Phong Nha</h5>
+                        <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
+                        <button
+                            type="button"
+                            class="btn-solid theme-danger mt-auto w-100"
+                            data-bs-toggle="dialog"
+                            data-bs-target="#md"
+                            data-title="Động Phong Nha"
+                            data-info="Động Phong Nha — Lịch trình: 3 ngày 2 đêm đi thuyền trên sông Son và tham quan hệ thống thạch nhũ. Giá vé mẫu: 3.800.000đ/người."
+                        >Chi tiết</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section aria-label="Câu hỏi thường gặp">
+            <div class="accordion theme-primary mt-7 shadow-sm" id="ac">
+                <details class="accordion-item" name="ac" open>
+                    <summary class="accordion-header">
+                        <span>Kinh nghiệm du lịch</span>
+                        <svg class="accordion-icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 6l4 4 4-4"></path>
+                        </svg>
+                    </summary>
+                    <div class="accordion-body">Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.</div>
+                </details>
+
+                <details class="accordion-item" name="ac">
+                    <summary class="accordion-header">
+                        <span>Chi phí dự kiến</span>
+                        <svg class="accordion-icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 6l4 4 4-4"></path>
+                        </svg>
+                    </summary>
+                    <div class="accordion-body">Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.</div>
+                </details>
+            </div>
+        </section>
+
+        <noscript>
+            <p class="mt-5 mb-0">Vui lòng bật JavaScript để mở hộp thoại xem chi tiết địa danh.</p>
+        </noscript>
     </main>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
