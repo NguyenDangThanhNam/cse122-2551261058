@@ -44,3 +44,50 @@ const WONDERS = [
         alt: 'Thạch nhũ bên trong động Phong Nha'
     }
 ];
+
+function createWonderCard(wonder) {
+    const article = document.createElement('article');
+    article.className = 'the';
+
+    const img = document.createElement('img');
+    img.className = 'card-image';
+    img.setAttribute('src', wonder.image);
+    img.setAttribute('alt', wonder.alt);
+    img.setAttribute('width', '400');
+    img.setAttribute('height', '150');
+
+    const body = document.createElement('div');
+    body.className = 'card-body';
+
+    const title = document.createElement('h2');
+    title.className = 'card-title';
+    title.textContent = `${wonder.id}. ${wonder.name}`;
+
+    const desc = document.createElement('p');
+    desc.className = 'card-desc';
+    desc.textContent = wonder.description;
+
+    body.appendChild(title);
+    body.appendChild(desc);
+    article.appendChild(img);
+    article.appendChild(body);
+
+    return article;
+}
+
+function renderWonders() {
+    const grid = document.getElementById('wonders-grid');
+    if (!grid) {
+        return;
+    }
+
+    const fragment = document.createDocumentFragment();
+    WONDERS.forEach((wonder) => {
+        fragment.appendChild(createWonderCard(wonder));
+    });
+
+    grid.textContent = '';
+    grid.appendChild(fragment);
+}
+
+renderWonders();
