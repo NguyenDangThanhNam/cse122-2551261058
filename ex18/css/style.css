@@ -93,3 +93,71 @@ h1 span {
     border-radius: 8px;
     object-fit: cover;
 }
+.flavor-box {
+    margin-top: 26px;
+    padding: 18px 22px;
+    border: 2px solid var(--color-green);
+    border-radius: var(--radius-box);
+    background-color: var(--bg-aside);
+}
+
+.flavor-title {
+    margin: 0 0 12px;
+    color: var(--color-green);
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.3;
+}
+
+.flavor-list {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    column-gap: 32px;
+}
+
+.flavor-list li {
+    margin-bottom: 6px;
+    font-size: 1rem;
+    line-height: 1.5;
+    break-inside: avoid;
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-color);
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .article-card {
+        padding: 20px 18px 24px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .flavor-list {
+        columns: 1;
+    }
+}
+
+@media (max-width: 400px) {
+    .article-card {
+        padding: 16px 14px 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .flavor-box {
+        padding: 14px 16px;
+    }
+}
