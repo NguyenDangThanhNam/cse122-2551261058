@@ -97,3 +97,35 @@ body {
     pointer-events: none;
     transition: background var(--transition-card);
 }
+.o-anh:hover,
+.o-anh:focus-visible {
+    box-shadow: var(--shadow-card-hover);
+}
+
+.o-anh:hover img,
+.o-anh:focus-visible img {
+    transform: scale(var(--zoom-scale));
+}
+
+.o-anh:hover .lop-phu,
+.o-anh:focus-visible .lop-phu {
+    background: linear-gradient(to bottom, var(--overlay-start), var(--overlay-end-hover));
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o-anh,
+    .o-anh img,
+    .lop-phu {
+        transition: none;
+    }
+
+    .o-anh:hover img,
+    .o-anh:focus-visible img {
+        transform: none;
+    }
+}
