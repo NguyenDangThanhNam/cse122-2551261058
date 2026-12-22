@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy tính bỏ túi đơn giản</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1 class="sr-only">Ứng dụng Máy tính bỏ túi đơn giản</h1>
+    </header>
+    <main class="calculator-page">
+        <div class="may-tinh" role="region" aria-label="Máy tính bỏ túi">
+            <section class="man-hinh" aria-label="Màn hình hiển thị">
+                <div class="phep-tinh" id="expression-display" aria-label="Biểu thức đang nhập"></div>
+                <div class="ket-qua" id="result-display" aria-live="polite" aria-label="Kết quả">0</div>
+            </section>
+            <noscript>
+                <p class="no-script-note">Vui lòng bật JavaScript để sử dụng máy tính.</p>
+            </noscript>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
