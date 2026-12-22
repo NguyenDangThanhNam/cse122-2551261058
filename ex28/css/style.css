@@ -1,0 +1,29 @@
+:root {
+    color-scheme: light;
+    --container-max-width: 900px;
+    --carousel-img-height: 360px;
+    --carousel-img-height-md: 280px;
+    --carousel-img-height-sm: 220px;
+    --caption-max-width: calc(100% - 2rem);
+    --caption-title-size: 1.15rem;
+    --caption-title-size-sm: 1rem;
+    --caption-text-size-sm: 0.85rem;
+    --caption-pad-y-sm: 0.5rem;
+    --caption-pad-x-sm: 0.9rem;
+    --caption-mb-sm: 2.75rem;
+    --title-size-sm: 1.65rem;
+    --focus-ring: #0d6efd;
+    --bg-page-dark: #0f172a;
+    --bg-surface-dark: #1e293b;
+    --border-dark: #334155;
+    --text-main-dark: #f8fafc;
+    --text-muted-dark: #cbd5e1;
+    --text-heading-dark: #60a5fa;
+    --pill-active-bg-dark: #2563eb;
+    --shadow-dark: 0 10px 26px rgba(0, 0, 0, 0.45);
+    --focus-ring-dark: #60a5fa;
+}
+
+.container {
+    max-width: var(--container-max-width);
+}
