@@ -70,3 +70,41 @@
         margin-inline-end: 0 !important;
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        --focus-ring: var(--focus-ring-dark);
+    }
+
+    body.bg-1 {
+        background-color: var(--bg-page-dark) !important;
+        color: var(--text-main-dark);
+    }
+
+    .club-card {
+        background-color: var(--bg-surface-dark);
+        border-color: var(--border-dark);
+        color: var(--text-main-dark);
+        box-shadow: var(--shadow-dark) !important;
+    }
+
+    .club-card .form-label,
+    .club-card .form-field label {
+        color: var(--text-main-dark);
+    }
+
+    .club-card .form-control {
+        background-color: var(--bg-input-dark);
+        border-color: var(--border-dark);
+        color: var(--text-main-dark);
+    }
+
+    .club-card .form-control::placeholder {
+        color: var(--text-muted-dark);
+    }
+
+    .club-card .alert.theme-success {
+        background-color: var(--bg-alert-dark);
+        border-color: var(--border-alert-dark);
+        color: var(--text-alert-dark);
+    }
+}
