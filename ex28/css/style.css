@@ -27,3 +27,23 @@
 .container {
     max-width: var(--container-max-width);
 }
+.carousel-img {
+    height: var(--carousel-img-height);
+    object-fit: cover;
+}
+
+.slide-caption {
+    width: max-content;
+    max-width: var(--caption-max-width);
+    overflow-wrap: anywhere;
+}
+
+.slide-title {
+    font-size: var(--caption-title-size);
+    margin-bottom: 0.25rem;
+}
+
+.page-title,
+.tab-pane {
+    overflow-wrap: anywhere;
+}
