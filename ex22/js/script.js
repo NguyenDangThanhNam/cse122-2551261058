@@ -50,3 +50,21 @@ function applyTheme(isDark) {
             : 'Đây là giao diện ở chế độ SÁNG (đang bật).';
     }
 }
+applyTheme(getInitialIsDark());
+
+if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+        const nextIsDark = !document.body.classList.contains('toi');
+        hasSavedPreference = true;
+        saveTheme(nextIsDark ? 'dark' : 'light');
+        applyTheme(nextIsDark);
+    });
+}
+
+if (darkModeQuery && typeof darkModeQuery.addEventListener === 'function') {
+    darkModeQuery.addEventListener('change', (event) => {
+        if (!hasSavedPreference) {
+            applyTheme(event.matches);
+        }
+    });
+}
