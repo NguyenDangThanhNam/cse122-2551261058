@@ -1,0 +1,58 @@
+:root {
+    --color-gold: #C9A227;
+    --color-border: #E07B00;
+    --color-highlight: #C62828;
+    --bg-page: #FFFFFF;
+    --text-body: #1f2937;
+    --focus-color: #E07B00;
+    --radius-box: 8px;
+    --shadow-img: 0 6px 16px rgba(0, 0, 0, 0.16);
+    --font-serif: Georgia, Cambria, "Times New Roman", serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    color: var(--text-body);
+    font-family: var(--font-serif);
+    padding: 32px 16px;
+}
+
+.muine-page {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.muine-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.muine-media {
+    margin: 0;
+}
+
+.muine-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--radius-box);
+    box-shadow: var(--shadow-img);
+}
+
+.muine-content h1 {
+    margin: 0 0 18px;
+    color: var(--color-gold);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-shadow: 1px 1px 0 #f5e6a8, 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
