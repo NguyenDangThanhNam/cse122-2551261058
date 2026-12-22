@@ -79,3 +79,70 @@ function renderTasks() {
     taskList.appendChild(fragment);
     updateFooter();
 }
+function setFormError(message) {
+    if (formError) {
+        formError.textContent = message;
+    }
+}
+
+function addTask(rawTitle) {
+    const title = rawTitle.trim();
+    if (!title) {
+        setFormError('Vui lòng nhập nội dung công việc trước khi thêm.');
+        if (taskInput) {
+            taskInput.focus();
+        }
+        return;
+    }
+
+    setFormError('');
+    tasks.push({ id: nextId, title, done: false });
+    nextId += 1;
+
+    if (taskInput) {
+        taskInput.value = '';
+        taskInput.focus();
+    }
+    renderTasks();
+}
+
+function toggleTask(id) {
+    tasks = tasks.map((task) => (task.id === id ? { ...task, done: !task.done } : task));
+    renderTasks();
+}
+
+function deleteTask(id) {
+    tasks = tasks.filter((task) => task.id !== id);
+    renderTasks();
+}
+
+if (taskForm && taskInput) {
+    taskForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        addTask(taskInput.value);
+    });
+
+    taskInput.addEventListener('input', () => {
+        if (formError && formError.textContent) {
+            setFormError('');
+        }
+    });
+}
+
+if (taskList) {
+    taskList.addEventListener('click', (event) => {
+        const item = event.target.closest('li[data-id]');
+        if (!item) {
+            return;
+        }
+        const id = Number(item.dataset.id);
+
+        if (event.target.closest('.nut-xoa')) {
+            deleteTask(id);
+            return;
+        }
+        toggleTask(id);
+    });
+}
+
+renderTasks();
