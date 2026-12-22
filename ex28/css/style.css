@@ -62,3 +62,36 @@
         transition: none;
     }
 }
+@media (max-width: 767.98px) {
+    .carousel-img {
+        height: var(--carousel-img-height-md);
+    }
+
+    .nav-pills {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title {
+        font-size: var(--title-size-sm);
+    }
+
+    .carousel-img {
+        height: var(--carousel-img-height-sm);
+    }
+
+    .slide-caption {
+        margin-bottom: var(--caption-mb-sm) !important;
+        padding: var(--caption-pad-y-sm) var(--caption-pad-x-sm) !important;
+    }
+
+    .slide-title {
+        font-size: var(--caption-title-size-sm);
+    }
+
+    .slide-caption p {
+        font-size: var(--caption-text-size-sm);
+    }
+}
