@@ -1,0 +1,25 @@
+:root {
+    --card-img-height: 180px;
+    --card-img-height-sm: 160px;
+    --card-hover-lift: -3px;
+    --transition-base: 0.2s ease;
+    --focus-ring: #2563eb;
+    --shadow-card-hover: 0 10px 24px rgba(15, 23, 42, 0.14);
+    --bg-page-dark: #0f172a;
+    --bg-surface-dark: #1e293b;
+    --border-dark: #334155;
+    --text-main-dark: #f8fafc;
+    --text-muted-dark: #cbd5e1;
+    --shadow-dark: 0 8px 20px rgba(0, 0, 0, 0.35);
+    --focus-ring-dark: #60a5fa;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
