@@ -24,3 +24,21 @@
     height: var(--card-img-height);
     object-fit: cover;
 }
+.card {
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card:hover {
+    transform: translateY(var(--card-hover-lift));
+    box-shadow: var(--shadow-card-hover);
+}
+
+.page-title,
+.card-title,
+.card-text,
+.accordion-header,
+.accordion-body,
+.dialog-title,
+.dialog-body {
+    overflow-wrap: anywhere;
+}
