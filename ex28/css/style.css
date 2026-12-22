@@ -95,3 +95,38 @@
         font-size: var(--caption-text-size-sm);
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --focus-ring: var(--focus-ring-dark);
+    }
+
+    body.bg-1 {
+        background-color: var(--bg-page-dark) !important;
+        color: var(--text-main-dark);
+    }
+
+    .page-title {
+        color: var(--text-heading-dark) !important;
+    }
+
+    .carousel {
+        box-shadow: var(--shadow-dark) !important;
+    }
+
+    .nav-pills .nav-link:not(.active) {
+        color: var(--text-muted-dark);
+    }
+
+    .nav-pills .nav-link.active {
+        background-color: var(--pill-active-bg-dark);
+        color: var(--text-main-dark);
+    }
+
+    .tab-content {
+        background-color: var(--bg-surface-dark) !important;
+        border-color: var(--border-dark) !important;
+        color: var(--text-main-dark);
+        box-shadow: var(--shadow-dark) !important;
+    }
+}
