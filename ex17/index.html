@@ -13,7 +13,61 @@
                 <h1>Đăng ký tài khoản</h1>
                 <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
             </header>
+
+            <div class="form-group">
+                <label for="full-name">Họ và tên</label>
+                <input
+                    type="text"
+                    id="full-name"
+                    name="fullName"
+                    class="form-control"
+                    autocomplete="name"
+                    aria-describedby="full-name-feedback"
+                >
+                <div class="tb" id="full-name-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    autocomplete="email"
+                    aria-describedby="email-feedback"
+                >
+                <div class="tb" id="email-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mật khẩu</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    class="form-control"
+                    autocomplete="new-password"
+                    aria-describedby="password-feedback"
+                >
+                <div class="tb" id="password-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="confirm-password">Xác nhận mật khẩu</label>
+                <input
+                    type="password"
+                    id="confirm-password"
+                    name="confirmPassword"
+                    class="form-control"
+                    autocomplete="new-password"
+                    aria-describedby="confirm-password-feedback"
+                >
+                <div class="tb" id="confirm-password-feedback" aria-live="polite"></div>
+            </div>
+
             <button type="submit" class="btn-submit">Đăng ký</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             <noscript>
                 <p class="no-script-note">Vui lòng bật JavaScript để kiểm tra dữ liệu biểu mẫu.</p>
             </noscript>
