@@ -1,0 +1,101 @@
+:root {
+    --bg-page: #f1f5f9;
+    --bg-body: #111827;
+    --bg-screen: #022c22;
+    --text-screen: #4ade80;
+    --bg-num: #25313f;
+    --bg-op: #0d6efd;
+    --bg-clear: #dc2626;
+    --bg-equals: #16a34a;
+    --text-light: #ffffff;
+    --focus-color: #4ade80;
+    --radius-body: 16px;
+    --radius-screen: 10px;
+    --radius-btn: 10px;
+    --shadow-body: 0 20px 50px rgba(0, 0, 0, 0.5);
+    --font-ui: Arial, Helvetica, sans-serif;
+    --font-mono: Consolas, "Courier New", monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-page);
+    font-family: var(--font-ui);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.calculator-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    background-color: var(--bg-body);
+    border-radius: var(--radius-body);
+    padding: 20px;
+    box-shadow: var(--shadow-body);
+}
+
+.man-hinh {
+    background-color: var(--bg-screen);
+    color: var(--text-screen);
+    font-family: var(--font-mono);
+    text-align: right;
+    border-radius: var(--radius-screen);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.phep-tinh {
+    min-height: 1.4em;
+    font-size: 1rem;
+    line-height: 1.4;
+    opacity: 0.9;
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+.ket-qua {
+    min-height: 1.25em;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-top: 6px;
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+.no-script-note {
+    margin: 12px 0 0;
+    color: var(--text-light);
+    font-size: 1rem;
+    text-align: center;
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-color);
+    outline-offset: 2px;
+}
