@@ -176,3 +176,22 @@ body {
     background-color: var(--bg-surface);
     transition: box-shadow 0.15s ease, transform 0.15s ease;
 }
+.menu-list a:hover,
+.menu-list a[aria-current="page"] {
+    background-color: var(--color-menu-hover);
+}
+
+.ad-img:hover {
+    box-shadow: var(--shadow-ad-hover);
+    transform: translateY(-2px);
+}
+
+:focus-visible {
+    outline: 2px solid var(--focus-color);
+    outline-offset: 2px;
+}
+
+.menu-list a:focus-visible {
+    outline: 2px solid var(--focus-on-dark);
+    outline-offset: -2px;
+}
