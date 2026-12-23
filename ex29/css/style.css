@@ -1,0 +1,42 @@
+:root {
+    color-scheme: light;
+    --bg-page: #f5f7fa;
+    --bg-surface: #ffffff;
+    --border-light: #e2e8f0;
+    --text-main: #0f172a;
+    --table-min-width: 620px;
+    --header-gap: 0.75rem;
+    --card-pad-sm: 1rem;
+    --title-size-sm: 1.2rem;
+    --transition-fast: 0.18s ease;
+    --focus-ring: #0d6efd;
+    --bg-page-dark: #0f172a;
+    --bg-surface-dark: #1e293b;
+    --border-dark: #334155;
+    --text-main-dark: #f8fafc;
+    --text-muted-dark: #cbd5e1;
+    --focus-ring-dark: #60a5fa;
+    --shadow-dark: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.bg-1 {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+}
+
+.card.shadow-sm {
+    background-color: var(--bg-surface);
+    border-color: var(--border-light);
+}
+
+.page-header {
+    gap: var(--header-gap);
+}
+
+.page-title {
+    overflow-wrap: anywhere;
+}
+
+.semester-badge {
+    white-space: nowrap;
+}
