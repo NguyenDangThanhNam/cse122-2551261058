@@ -32,3 +32,25 @@
     flex: 0 0 var(--sidebar-width);
     background-color: var(--bg-sidebar);
 }
+.progress {
+    --bs-progress-height: var(--progress-height);
+}
+
+.page-header,
+.chapter-item {
+    gap: var(--header-gap);
+}
+
+.page-title,
+.sidebar-brand,
+.chapter-header {
+    overflow-wrap: anywhere;
+}
+
+.kpi-value {
+    font-variant-numeric: tabular-nums;
+}
+
+.chapter-badge {
+    white-space: nowrap;
+}
