@@ -40,3 +40,17 @@
 .semester-badge {
     white-space: nowrap;
 }
+.student-table {
+    min-width: var(--table-min-width);
+}
+
+.cell-num {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.cell-code,
+.cell-badge,
+.student-table .badge {
+    white-space: nowrap;
+}
