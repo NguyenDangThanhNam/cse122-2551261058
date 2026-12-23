@@ -77,3 +77,21 @@
         transform: none;
     }
 }
+@media (max-width: 767.98px) {
+    .dashboard-shell {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .page-header {
+        flex-wrap: wrap;
+    }
+
+    .chapter-item {
+        flex-wrap: wrap;
+    }
+}
