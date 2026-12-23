@@ -81,3 +81,37 @@
         padding: var(--card-pad-sm);
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --focus-ring: var(--focus-ring-dark);
+    }
+
+    body.bg-1 {
+        background-color: var(--bg-page-dark);
+        color: var(--text-main-dark);
+    }
+
+    .card.shadow-sm {
+        background-color: var(--bg-surface-dark);
+        border-color: var(--border-dark);
+        color: var(--text-main-dark);
+        box-shadow: var(--shadow-dark);
+    }
+
+    .student-table tbody td,
+    .student-table tbody th {
+        color: var(--text-main-dark);
+        border-color: var(--border-dark);
+    }
+
+    .page-item:not(.active):not(.disabled) .page-link {
+        color: var(--text-main-dark);
+        border-color: var(--border-dark);
+    }
+
+    .page-item.disabled .page-link {
+        color: var(--text-muted-dark);
+        border-color: var(--border-dark);
+    }
+}
