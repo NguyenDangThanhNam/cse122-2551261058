@@ -95,3 +95,41 @@
         flex-wrap: wrap;
     }
 }
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --focus-ring: var(--focus-ring-dark);
+    }
+
+    body.bg-1 {
+        background-color: var(--bg-page-dark);
+        color: var(--text-main-dark);
+    }
+
+    .sidebar {
+        background-color: var(--bg-sidebar-dark);
+    }
+
+    .kpi-card,
+    .chapter-card {
+        background-color: var(--bg-surface-dark);
+        color: var(--text-main-dark);
+        box-shadow: var(--shadow-dark);
+    }
+
+    .chapter-header {
+        background-color: var(--bg-surface-dark);
+        color: var(--text-main-dark);
+        border-color: var(--border-dark);
+    }
+
+    .chapter-item {
+        background-color: var(--bg-surface-dark);
+        color: var(--text-main-dark);
+        border-color: var(--border-dark);
+    }
+
+    .kpi-label {
+        color: var(--text-muted-dark);
+    }
+}
